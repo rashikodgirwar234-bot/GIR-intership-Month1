@@ -38,3 +38,20 @@ Steps performed:
 9. Verified the Spot Instance.
 
 ### 4. Practical Implementation
+Step1:
+name the instance and select Ubuntu
+<img width="1274" height="844" alt="image" src="https://github.com/user-attachments/assets/dce03d11-f909-4e46-aa00-66023ec55cae" />
+
+Step2:
+<img width="1241" height="847" alt="image" src="https://github.com/user-attachments/assets/60073018-5d67-494e-ae45-7799fdf388c4" />
+
+step3:
+In advanced option select these and launch the instance:
+<img width="1040" height="727" alt="WhatsApp Image 2026-12-13 at 8 52 13 PM" src="https://github.com/user-attachments/assets/54a5caa9-fd52-40c0-9a79-09c775f678c5" />
+
+
+step4:
+The instance is successfully created:
+<img width="1280" height="60" alt="WhatsApp Image 2026-12-13 at 8 47 04 PM" src="https://github.com/user-attachments/assets/d626d1a4-b568-489c-bc67-82eed3df27cf" />
+
+
