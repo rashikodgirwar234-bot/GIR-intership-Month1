@@ -1,0 +1,8 @@
+Git Collaboration Practical
+Day: 7
+
+This file demonstrates:
+1. Git Branching
+2. Git Commit
+3. Git Push
+4. Git Pull Request
