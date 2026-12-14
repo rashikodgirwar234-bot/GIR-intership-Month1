@@ -68,3 +68,31 @@ step19
 <img width="1920" height="1080" alt="Screenshot (59)" src="https://github.com/user-attachments/assets/f8d985bb-df5f-4584-a9b1-58799b03c4d4" />
 step20
 <img width="1920" height="1080" alt="Screenshot (60)" src="https://github.com/user-attachments/assets/64b244ff-d5a3-4c0a-92a8-c50f6bd0ae41" />
+
+step21
+<img width="1920" height="1080" alt="Screenshot (61)" src="https://github.com/user-attachments/assets/7b22fc0b-66d4-4c86-a048-f610a5ddf2bb" />
+
+step22
+<img width="1920" height="1080" alt="Screenshot (62)" src="https://github.com/user-attachments/assets/5d8fc9f4-eabd-4703-82f0-5edd666feb0f" />
+step23
+<img width="1920" height="1080" alt="Screenshot (63)" src="https://github.com/user-attachments/assets/9356e51e-ce04-4bd1-98d3-1751714c2412" />
+step24
+<img width="1920" height="1080" alt="Screenshot (63)" src="https://github.com/user-attachments/assets/e5175516-e513-47c3-8bf5-ccdf33626678" />
+
+step25
+<img width="1920" height="1080" alt="Screenshot (65)" src="https://github.com/user-attachments/assets/d3edc5d2-a365-4281-899c-e9f89054bbc6" />
+
+
+step26
+<img width="1920" height="1080" alt="Screenshot (66)" src="https://github.com/user-attachments/assets/5385853e-111d-4969-b5cd-ae806b2b4dad" />
+
+step27
+<img width="1920" height="1080" alt="Screenshot (66)" src="https://github.com/user-attachments/assets/2874db6e-b569-418b-9daf-a0e913897698" />
+step28
+<img width="1920" height="1080" alt="Screenshot (68)" src="https://github.com/user-attachments/assets/a19b0954-a050-46be-bbf7-eed46c730dea" />
+step29
+<img width="1920" height="1080" alt="Screenshot (69)" src="https://github.com/user-attachments/assets/bd2392c8-7180-4aa4-9990-3a701547ed53" />
+step30
+<img width="1920" height="1080" alt="Screenshot (70)" src="https://github.com/user-attachments/assets/6ba27546-f414-4c7f-8d16-c05db0fa0360" />
+step31
+<img width="1920" height="1080" alt="Screenshot (70)" src="https://github.com/user-attachments/assets/ff8eab5b-9c54-4279-9b12-a64e8c5f3752" />
