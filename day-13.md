@@ -51,6 +51,18 @@ Step13:Results
 
 <img width="1920" height="1080" alt="Screenshot (94)" src="https://github.com/user-attachments/assets/8dd009e7-80c2-4917-b43b-bceadda421ea" />
 
+Step14:to run our workshop app we have to use this commands
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-16 at 9 26 00 PM" src="https://github.com/user-attachments/assets/380199dc-ebae-409e-81de-47a80348675d" />
+
+Step15:
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-16 at 9 26 11 PM" src="https://github.com/user-attachments/assets/3d81b6e1-79fd-47ed-9ec7-deeeba665a8a" />
+
+Step16:final result but there are some issues we have to clear it 
+
+<img width="1600" height="900" alt="WhatsApp Image 2026-12-16 at 9 26 19 PM" src="https://github.com/user-attachments/assets/e8c37d8f-bc94-40f9-ab1e-bdd2c1f2dabd" />
+
 
 
 
