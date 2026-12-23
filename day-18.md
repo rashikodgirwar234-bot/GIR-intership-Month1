@@ -72,15 +72,6 @@ After building the application, we check whether it is working correctly. Testin
 
 Once the application passes the required checks, it is deployed to the required environment so that users can access it.
 
-### Figure 2: Software Development Process
-
-```mermaid
-flowchart LR
-    A["Source Code"] --> B["Build"]
-    B --> C["Test"]
-    C --> D["Deploy"]
-    D --> E["Final Application"]
-```
 
 The main goal of these stages is to deliver good-quality software to users.
 
@@ -106,7 +97,7 @@ For example, when a developer makes changes and pushes the code to GitHub, Jenki
 
 In simple words, CI means regularly combining code changes and checking whether the updated application is working properly.
 
-### Figure 3: Continuous Integration Workflow
+### Figure 2: Continuous Integration Workflow
 
 ```mermaid
 flowchart TD
@@ -140,17 +131,6 @@ For example, after testing is completed, the application can be moved to a stagi
 
 **Production Environment:** This is the environment where the actual users access the application.
 
-### Figure 4: Continuous Delivery Process
-
-```mermaid
-flowchart TD
-    A["Source Code"] --> B["Build"]
-    B --> C["Testing Environment"]
-    C --> D["Staging Environment"]
-    D --> E["Ready for Release"]
-    E --> F["Manual Approval"]
-    F --> G["Production Environment"]
-```
 
 The main idea of Continuous Delivery is to keep the application ready for release, even if the final production deployment requires approval.
 
@@ -164,18 +144,6 @@ If all the tests pass, the application is automatically deployed to the producti
 
 This helps deliver software updates more frequently.
 
-### Figure 5: Continuous Deployment Process
-
-```mermaid
-flowchart TD
-    A["Source Code"] --> B["Build"]
-    B --> C["Run Tests"]
-    C --> D{"Tests Passed?"}
-    D -->|Yes| E["Automatic Deployment"]
-    E --> F["Production Environment"]
-    D -->|No| G["Fix Errors"]
-    G --> A
-```
 
 ## 7. Difference Between Continuous Integration, Continuous Delivery and Continuous Deployment
 
@@ -199,7 +167,7 @@ It can build the application, execute test cases and proceed with deployment bas
 
 This makes the complete process easier to manage and reduces manual effort.
 
-### Figure 6: Overall Jenkins CI/CD Workflow
+### Figure 3: Overall Jenkins CI/CD Workflow
 
 ```mermaid
 flowchart TD
